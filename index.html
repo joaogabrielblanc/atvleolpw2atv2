@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+
+<style>
+    form {
+        max-width: 300px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        font-family: Arial;
+    }
+
+    label {
+        font-weight: bold;
+    }
+
+    input {
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+
+    #erro {
+        color: red;
+        margin-top: 10px;
+        font-size: 14px;
+    }
+</style>
+
+<form id="form-endereco">
+    <label for="cep">CEP:</label>
+    <input type="text" id="cep" maxlength="9" placeholder="Digite o CEP">
+
+    <label for="logradouro">Logradouro:</label>
+    <input type="text" id="logradouro" readonly>
+
+    <label for="bairro">Bairro:</label>
+    <input type="text" id="bairro" readonly>
+
+    <label for="cidade">Cidade:</label>
+    <input type="text" id="cidade" readonly>
+
+    <label for="uf">UF:</label>
+    <input type="text" id="uf" readonly>
+</form>
+
+<p id="erro"></p>
+
+
+</body>
+<script src="script.js"></script>
+</html>
