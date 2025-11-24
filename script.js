@@ -12,7 +12,6 @@ inputCep.addEventListener("input", function () {
     this.value = valor;
 });
 
-// CONSULTA AO PERDER O FOCO
 inputCep.addEventListener("blur", async function () {
     let cep = this.value.replace(/\D/g, ""); // remove hífen
 
